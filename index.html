@@ -82,8 +82,18 @@ main{overflow-x:clip}.cv{color:var(--blue);white-space:nowrap;text-decoration:un
 .hero .actions{flex-wrap:wrap;gap:15px 22px}
 @media(max-width:420px){.hero .actions{gap:12px}.hero .primary{padding:12px}.hero .actions a:last-child{white-space:nowrap}}
 </style>
-<link rel="stylesheet" href="assets/editorial/motion.css"><link rel="stylesheet" href="assets/editorial/electric.css"><link rel="stylesheet" href="assets/editorial/demos.css"><link rel="stylesheet" href="assets/editorial/story.css"></head><body>
-<header><nav><a class="brand" href="#">aditya arya<b>✳</b></a><a href="#work">Work</a><a class="story" href="#story">Journey</a><a class="oss" href="#source">Open source</a><a class="pill" href="#contact">Let’s talk ↗</a></nav><div id="progress"></div></header>
+<link rel="stylesheet" href="assets/editorial/motion.css"><link rel="stylesheet" href="assets/editorial/electric.css"><link rel="stylesheet" href="assets/editorial/demos.css"><link rel="stylesheet" href="assets/editorial/story.css"><style>
+nav{white-space:nowrap}nav .resume-tab,.actions .cv{border-radius:40px;font-weight:600;text-decoration:none;white-space:nowrap}
+nav .resume-tab{background:var(--blue);color:white;padding:10px 18px}
+nav .resume-tab:hover{background:var(--ink)}
+.actions .cv{padding:13px 20px;border:1.5px solid var(--blue)}
+.actions .cv:hover{background:var(--blue);color:white}
+@media(max-width:900px){nav{gap:14px}nav .resume-tab{padding:10px 14px}}
+@media(max-width:680px){nav .story{display:none}nav{gap:10px;font-size:12px}}
+@media(max-width:530px){nav .oss{display:none}.hero .actions{gap:10px}.actions .cv{padding:11px 13px}}
+@media(max-width:440px){nav .pill{display:none}}@media(max-width:380px){nav .pill{display:none}.hero .actions{font-size:12px}.hero .actions .cv{padding:11px 9px}}
+</style></head><body>
+<header><nav><a class="brand" href="#">aditya arya<b>✳</b></a><a href="#work">Work</a><a class="story" href="#story">Journey</a><a class="oss" href="#source">Open source</a><a class="pill" href="#contact">Let’s talk ↗</a><a class="resume-tab" href="resume.html">Résumé ↗</a></nav><div id="progress"></div></header>
 <main>
 <div class="cover">
 <div class="hero">
