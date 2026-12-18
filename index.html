@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0b1026" />
+  <meta name="theme-color" content="#f7f2e6" />
   <title>Aditya Arya — From a café counter to AI agents</title>
   <meta name="description" content="Café owner, trader, then a self-taught builder. The journey from running Kitty Café in Gwalior to shipping VedPatrika, MCP servers and a fleet of AI agents, with proof at every step." />
   <link rel="canonical" href="https://adityarya.dev/" />
@@ -20,505 +20,134 @@
   <meta name="twitter:creator" content="@adityarya_ai" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2309090b'/><text x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%2334d399' text-anchor='middle'>AA</text></svg>" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="ab7623d2-d287-4aab-8f7e-bb1838ffde8e"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/","jobTitle":"Builder of AI agents and products","sameAs":["https://github.com/adityarya24","https://www.linkedin.com/in/adityaryawork","https://x.com/adityarya_ai"]}
   </script>
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0b1026;
-      --surface: #121a3a;
-      --text: #eef0fb;
-      --muted: #a7aecb;
-      --faint: #6f78a0;
-      --line: #232c52;
-      --accent: #fb7185;
-      --accent-soft: rgba(251, 113, 133, 0.12);
-      --chip: #161f44;
-      --ink: #fcd34d;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      position: relative;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.7 "Inter", system-ui, -apple-system, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    img { max-width: 100%; height: auto; display: block; }
-
-    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-
-    nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font-size: 14px; }
-    nav .mark { font: 500 13px "JetBrains Mono", monospace; color: var(--text); letter-spacing: .02em; }
-    nav .links { display: flex; gap: 18px; }
-    nav .links a { color: var(--muted); }
-
-    header.intro { padding: 64px 0 40px; }
-    .eyebrow { font: 500 12px "JetBrains Mono", monospace; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
-    h1 {
-      font: 400 clamp(38px, 7vw, 60px)/1.08 "Newsreader", Georgia, serif;
-      letter-spacing: -0.02em;
-      margin: 14px 0 22px;
-    }
-    h1 em { font-style: italic; color: var(--accent); }
-    .lede { font-size: 18px; color: var(--muted); max-width: 620px; }
-    .lede strong { color: var(--text); font-weight: 600; }
-    .status {
-      display: inline-flex; align-items: center; gap: 8px; margin-top: 26px;
-      padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px;
-      font-size: 13px; color: var(--muted); background: var(--surface);
-    }
-    .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-    .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px;
-      font-size: 14px; font-weight: 600; border: 1px solid var(--line); color: var(--text); background: var(--surface);
-    }
-    .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
-    .btn:hover { text-decoration: none; border-color: var(--accent); }
-
-    .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin: 44px 0 16px; }
-    .facts div { background: color-mix(in srgb, var(--surface) 80%, transparent); backdrop-filter: blur(8px); padding: 18px 16px; }
-    .facts strong { display: block; font: 400 28px/1.1 "Newsreader", Georgia, serif; }
-    .facts span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--muted); }
-
-    h2.section { font: 400 30px/1.2 "Newsreader", Georgia, serif; margin: 72px 0 8px; letter-spacing: -0.01em; }
-    p.section-note { color: var(--muted); margin-bottom: 30px; }
-
-    /* The journey: a rail on the left, one chapter per stop */
-    .journey { position: relative; padding-left: 48px; }
-    .journey::before { content: ""; position: absolute; left: 17px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--line); }
-    .rail-fill {
-      position: absolute; left: 17px; top: 8px; width: 3px; height: 0; border-radius: 3px;
-      background: linear-gradient(#a78bfa, #d4a373, #fbbf24, #34d399, #60a5fa, #f87171, #22d3ee, #f472b6);
-      background-size: 100% var(--rail-h, 100%);
-    }
-    .stop { position: relative; padding-bottom: 46px; }
-    .stop { --c: var(--accent); }
-    .dot {
-      position: absolute; left: -48px; top: -2px; width: 38px; height: 38px; border-radius: 50%;
-      display: grid; place-items: center; font-size: 18px; z-index: 1;
-      background: var(--surface); border: 2px solid var(--c);
-      box-shadow: 0 0 0 5px var(--bg), 0 6px 18px color-mix(in srgb, var(--c) 30%, transparent);
-    }
-    .stop.now .dot { animation: pulse 2.4s ease-in-out infinite; }
-    @keyframes pulse { 50% { box-shadow: 0 0 0 5px var(--bg), 0 0 0 11px color-mix(in srgb, var(--c) 22%, transparent); } }
-    .stop h3 { color: var(--text); }
-    .stop .when { color: var(--c); }
-    .when { font: 500 12px "JetBrains Mono", monospace; color: var(--faint); letter-spacing: .06em; text-transform: uppercase; }
-    .stop h3 { font: 500 24px/1.25 "Newsreader", Georgia, serif; margin: 4px 0 10px; }
-    .stop p { color: var(--muted); margin-bottom: 12px; }
-    .stop p strong { color: var(--text); font-weight: 600; }
-    .lesson {
-      border-left: 3px solid var(--c); background: color-mix(in srgb, var(--c) 10%, transparent); padding: 10px 14px; border-radius: 0 8px 8px 0;
-      font-size: 15px; color: var(--text); margin: 14px 0;
-    }
-    .lesson b { font: 500 11px "JetBrains Mono", monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--c); display: block; margin-bottom: 2px; }
-    .proof { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .proof a, .proof span {
-      font: 500 12.5px "JetBrains Mono", monospace; padding: 5px 10px; border-radius: 6px;
-      background: var(--chip); color: var(--text); border: 1px solid var(--line);
-    }
-    .proof a:hover { border-color: var(--accent); text-decoration: none; }
-    figure { margin: 16px 0 4px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
-    figcaption { font-size: 13px; color: var(--muted); padding: 10px 14px; border-top: 1px solid var(--line); }
-    .builds { list-style: none; margin: 12px 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-    .builds li { padding: 12px 16px; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--muted); }
-    .builds li:last-child { border-bottom: 0; }
-    .builds li a { font-weight: 600; }
-    .builds li .m { font: 12px "JetBrains Mono", monospace; color: var(--faint); margin-left: 6px; }
-
-    .principles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .principles div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
-    .principles h4 { font-size: 15px; margin-bottom: 4px; }
-    .principles p { font-size: 14.5px; color: var(--muted); }
-
-    footer { margin: 80px 0 0; padding: 40px 0 60px; border-top: 1px solid var(--line); }
-    footer h2 { font: 400 30px/1.2 "Newsreader", Georgia, serif; margin-bottom: 8px; }
-    footer p { color: var(--muted); margin-bottom: 20px; }
-    .small { font-size: 13px; color: var(--faint); margin-top: 40px; }
-
-
-
-    /* Terminal */
-    .term { background: #0d1117; border-color: #1f2630; }
-    .term-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; background: #161b22; border-bottom: 1px solid #1f2630; }
-    .term-bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
-    .term-bar i:nth-child(2) { background: #febc2e; } .term-bar i:nth-child(3) { background: #28c840; }
-    .term-bar span { margin-left: 8px; font: 12px "JetBrains Mono", monospace; color: #8b949e; }
-    .term-body { margin: 0; padding: 16px 18px; min-height: 250px; font: 13px/1.75 "JetBrains Mono", monospace; color: #c9d1d9; white-space: pre-wrap; word-break: break-word; }
-    .term-body .p { color: #7ee787; } .term-body .ok { color: #7ee787; } .term-body .warn { color: #e3b341; } .term-body .dim { color: #8b949e; }
-    .caret { display: inline-block; width: 8px; height: 15px; background: #c9d1d9; vertical-align: -2px; animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
-    .term figcaption { color: #8b949e; border-color: #1f2630; background: #0d1117; }
-
-    /* Diary touches */
-    .note {
-      display: block; width: fit-content; margin: -4px 0 12px; transform: rotate(-2deg);
-      font: 600 22px/1.15 "Caveat", cursive; color: var(--ink);
-    }
-    .note::before { content: "↳ "; }
-    @media (min-width: 1240px) {
-      .stop .note { position: absolute; right: -230px; top: 18px; width: 200px; margin: 0; transform: rotate(-4deg); }
-      .stop .note::before { content: "← "; }
-      .stop:nth-of-type(even) .note { transform: rotate(3deg); }
-    }
-    figure.polaroid {
-      position: relative; background: #f5f2ea; border: 0; border-radius: 3px; padding: 10px 10px 0;
-      transform: rotate(-1.2deg); box-shadow: 0 14px 34px rgba(0,0,0,.45); overflow: visible; margin: 22px 6px 12px;
-    }
-    figure.polaroid.tilt-r { transform: rotate(1.2deg); }
-    figure.polaroid.narrow { max-width: 420px; margin-left: auto; margin-right: auto; }
-    figure.polaroid img { border-radius: 1px; }
-    figure.polaroid figcaption {
-      border: 0; background: none; color: #2b2a33; text-align: center; padding: 10px 8px 14px;
-      font: 700 22px/1.2 "Caveat", cursive;
-    }
-    figure.polaroid::before {
-      content: ""; position: absolute; top: -12px; left: 50%; width: 110px; height: 26px; transform: translateX(-50%) rotate(-3deg);
-      background: rgba(252, 211, 77, .55); box-shadow: 0 1px 3px rgba(0,0,0,.2); z-index: 1;
-    }
-    figure.polaroid:hover { transform: rotate(0deg) scale(1.01); }
-    header.intro { position: relative; }
-    figure.polaroid.me { width: 250px; transform: rotate(4deg); margin: 0; }
-    figure.polaroid.me figcaption { font-size: 20px; }
-    @media (min-width: 1160px) {
-      figure.polaroid.me { position: absolute; right: -300px; top: 70px; }
-    }
-    @media (max-width: 1159px) {
-      figure.polaroid.me { width: 190px; float: right; margin: 0 0 16px 18px; }
-      figure.polaroid.me figcaption { font-size: 17px; padding: 8px 6px 10px; }
-    }
-    @media (max-width: 600px) {
-      figure.polaroid.me { float: none; width: 200px; margin: 6px auto 28px; }
-    }
-    /* Proof of work: numbers and heatmap pulled from GitHub every night */
-    .gh { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 20px; }
-    .gh-nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
-    .gh-nums strong { display: block; font: 400 30px/1.1 "Newsreader", Georgia, serif; color: var(--ink); }
-    .gh-nums span { display: block; font-size: 13px; line-height: 1.4; color: var(--muted); }
-    .heat { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 1fr); grid-auto-columns: 1fr; gap: 3px; }
-    .heat i { aspect-ratio: 1; border-radius: 2px; background: var(--chip); }
-    .heat i[data-l="1"] { background: rgba(252, 211, 77, .25); }
-    .heat i[data-l="2"] { background: rgba(252, 211, 77, .5); }
-    .heat i[data-l="3"] { background: rgba(252, 211, 77, .75); }
-    .heat i[data-l="4"] { background: var(--ink); }
-    .heat-foot { display: flex; justify-content: space-between; gap: 12px; margin-top: 10px; font: 500 11.5px "JetBrains Mono", monospace; color: var(--faint); }
-    .shipped { list-style: none; margin-top: 18px; border-top: 1px solid var(--line); }
-    .shipped li { display: flex; gap: 10px; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; min-width: 0; }
-    .shipped li:last-child { border-bottom: 0; padding-bottom: 0; }
-    .shipped .repo { font: 500 12px "JetBrains Mono", monospace; color: var(--ink); flex: none; }
-    .shipped a { color: var(--muted); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .shipped a:hover { color: var(--text); }
-    .shipped time { font: 500 11.5px "JetBrains Mono", monospace; color: var(--faint); flex: none; }
-    @media (max-width: 600px) {
-      .gh { padding: 16px; }
-      .gh-nums strong { font-size: 24px; }
-      .heat { gap: 2px; }
-      .shipped li { flex-wrap: wrap; gap: 2px 10px; }
-      .shipped a { flex-basis: 100%; order: 3; white-space: normal; }
-    }
-    /* Effects */
-    h1 em { color: var(--accent); }
-    .facts div, .principles div, .builds li, figure, .btn { transition: transform .25s ease, box-shadow .25s ease, border-color .25s; }
-    .facts div:hover, .principles div:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0,0,0,.45), 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent); }
-    .builds li:hover { background: color-mix(in srgb, var(--c, var(--accent)) 6%, var(--surface)); }
-    figure:hover { transform: translateY(-3px); box-shadow: 0 18px 44px rgba(0,0,0,.5); }
-    .btn:hover { transform: translateY(-2px); }
-    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) {
-      .stop.now .dot { animation: none; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-    }
-    @media (max-width: 600px) {
-      nav .links { gap: 14px; }
-      nav .links .hide-sm { display: none; }
-      header.intro { padding: 36px 0 24px; }
-      .lede { font-size: 16.5px; }
-      .facts { grid-template-columns: 1fr; }
-      .principles { grid-template-columns: 1fr; }
-      .journey { padding-left: 42px; }
-      .journey::before, .rail-fill { left: 14px; }
-      .dot { left: -42px; width: 32px; height: 32px; font-size: 15px; }
-
-    }
-  </style>
   <script defer data-website-id="5s4o0k4h622k1n3o" src="https://analytics.yuvaanlabs.com/js/script.js"></script>
-</head>
-<body>
-  <div class="wrap">
-    <nav>
-      <span class="mark">aditya arya</span>
-      <span class="links">
-        <a href="#journey">Journey</a>
-        <a href="#now" class="hide-sm">Now</a>
-        <a href="#proof" class="hide-sm">Proof</a>
-        <a href="#contact">Contact</a>
-      </span>
-    </nav>
-
-    <header class="intro">
-      <figure class="polaroid me">
-        <img src="assets/aditya.jpg" alt="Aditya at a restaurant table, looking at his phone and smiling" width="560" height="700" />
-        <figcaption>that's me 👋 checking on my agents</figcaption>
-      </figure>
-      <p class="eyebrow">Café owner · Trader · Self-taught builder</p>
-      <h1>From a café counter<br />to <em>AI agents</em>.</h1>
-      <p class="lede">
-        I didn't come to software through a CS degree. I came through <strong>customers</strong>, <strong>markets</strong>,
-        and a lot of curiosity. When AI made building possible for one person, I started shipping, and I haven't stopped.
-        This page is that journey, with proof at every stop.
-      </p>
-      <span class="status">Open to roles and projects in AI agents &amp; automation</span>
-      <div class="cta">
-        <a class="btn primary" href="mailto:adityaryawork@gmail.com">Email me</a>
-        <a class="btn" href="https://www.linkedin.com/in/adityaryawork" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/adityarya24" target="_blank" rel="noopener">GitHub</a>
-      </div>
-
-      <div class="facts">
-        <div><strong>4 years</strong><span>running a café, 100+ customers a day</span></div>
-        <div><strong>1 live product</strong><span>VedPatrika: payments, WhatsApp, PDFs</span></div>
-        <div><strong>24/7</strong><span>AI agents on my own server</span></div>
-      </div>
-    </header>
-
-    <h2 class="section" id="journey">The journey</h2>
-    <p class="section-note">Every stop taught me something the next one needed.</p>
-
-    <div class="journey">
-      <div class="rail-fill" aria-hidden="true"></div>
-      <section class="stop" style="--c:#a78bfa">
-        <span class="dot" aria-hidden="true">💡</span>
-        <p class="when">Always</p>
-        <h3>The tech enthusiast who never shipped</h3>
-        <span class="note" aria-hidden="true">used everything, built nothing (yet)</span>
-        <p>I've always been the person who tries new tech first. But for years that meant using software, not making it. Building felt like something other people did.</p>
-      </section>
-
-      <section class="stop" style="--c:#d4a373">
-        <span class="dot" aria-hidden="true">☕</span>
-        <p class="when">2018 – 2022 · Gwalior</p>
-        <h3>Kitty Café</h3>
-        <span class="note" aria-hidden="true">where I learned to really listen</span>
-        <p>I founded and ran <strong>Kitty Café</strong> in Gwalior. Within a year it was among the <strong>top 10 cafés in the city</strong>, serving <strong>100+ customers a day</strong> with a team of eight. I handled complaints at the counter, vendors, inventory and the P&amp;L myself.</p>
-        <p>COVID closed it. Hard lesson, and it pushed me to look at what else I could build.</p>
-        <div class="lesson"><b>What it taught me</b>Listen to the customer, then fix the real problem, not just the question they asked.</div>
-      </section>
-
-      <section class="stop" style="--c:#fbbf24">
-        <span class="dot" aria-hidden="true">📈</span>
-        <p class="when">2022 – present</p>
-        <h3>Markets</h3>
-        <span class="note" aria-hidden="true">red days taught me more than green ones</span>
-        <p>I started trading <strong>Indian equities</strong>, then moved into <strong>crypto</strong> and <strong>gold</strong>. Alongside, I took freelance technical support work: triaging API failures, server misconfigurations and webhook issues, and writing clear root-cause notes for clients.</p>
-        <figure class="polaroid tilt-r">
-          <img src="assets/trading-chart.jpg" alt="Gold (XAU/USD) 15-minute chart on TradingView with entry, stop-loss and two take-profit levels marked" width="1000" height="606" loading="lazy" />
-          <figcaption>gold on the 15-min chart, levels marked</figcaption>
-        </figure>
-        <div class="lesson"><b>What it taught me</b>Risk, discipline and journaling. Decisions from data, not from mood.</div>
-        <div class="proof">
-          <a href="https://github.com/adityarya24/trading-mcp-server" target="_blank" rel="noopener">trading-mcp-server ↗</a>
-          <span>built later: NSE/BSE briefs + trade journal</span>
-        </div>
-      </section>
-
-      <section class="stop" style="--c:#34d399">
-        <span class="dot" aria-hidden="true">✨</span>
-        <p class="when">2025</p>
-        <h3>AI walks in</h3>
-        <span class="note" aria-hidden="true">this is where it clicked</span>
-        <p>Last year AI changed how I work. With <strong>Claude</strong> and agent setups like <strong>OpenClaw</strong>, the gap between "I wish this existed" and working software got small enough for one person to cross in an evening.</p>
-        <p>So I stopped waiting to "learn to code first". I learned by shipping: small tools, then bigger ones, working through what the agents wrote and fixing what broke.</p>
-        <div class="lesson"><b>What changed</b>Curiosity finally had a way out. The limit became taste and persistence, not a degree.</div>
-      </section>
-
-      <section class="stop" style="--c:#60a5fa">
-        <span class="dot" aria-hidden="true">🛠️</span>
-        <p class="when">2026 · First builds</p>
-        <h3>Tools for agents, then an engine</h3>
-        <span class="note" aria-hidden="true">built what my own agents needed</span>
-        <p>My first public projects were the things my own agents needed:</p>
-        <ul class="builds">
-          <li><a href="https://github.com/adityarya24/AgentRelay" target="_blank" rel="noopener">AgentRelay</a> <span class="m">Apr · archived</span><br />WebSocket relay so agents can talk to each other with rate limits and an identity registry.</li>
-          <li><a href="https://github.com/adityarya24/astro-skill" target="_blank" rel="noopener">astro-skill</a> <span class="m">Jul · open source</span><br />Vedic astrology engine on Swiss Ephemeris: kundali, dasha, panchang, guna milan, bilingual PDFs. No API keys.</li>
-          <li><a href="https://yuvaanlabs.com/hivelane/" target="_blank" rel="noopener">Hivelane</a> <span class="m">Oct · launched</span><br />Air traffic control for coding agents: routes each task to the agent that fits it, gives every worker its own git worktree, and hands the work on when a seat runs low.</li>
-        </ul>
-        <figure class="term">
-          <div class="term-bar"><i></i><i></i><i></i><span>hivelane ~ bash</span></div>
-          <pre class="term-body" aria-label="Hivelane terminal session"><code data-lines='[
-["$ ","hivelane setup"],
-["","→ finds the coding CLIs on this machine and connects them"],
-["$ ","hivelane-dispatch run auto \"add tests for the refund flow\" --capability coding --worktree --background"],
-["","→ AUTO ROUTE: Selected codex because it is installed and matched: coding; 38% used vs claude 61%"],
-["","→ background job started in its own git worktree"],
-["","! codex is near its limit, handing off with the diff and the last checkpoint"],
-["","✓ done · review it, then merge"]
-]'></code><span class="caret"></span></pre>
-          <figcaption>Illustrative session. The commands and the route line are real, from the <a href="https://yuvaanlabs.com/hivelane/" target="_blank" rel="noopener">Hivelane page</a>.</figcaption>
-        </figure>
-      </section>
-
-      <section class="stop" style="--c:#f87171">
-        <span class="dot" aria-hidden="true">🪔</span>
-        <p class="when">2026 · August</p>
-        <h3>VedPatrika goes live</h3>
-        <span class="note" aria-hidden="true">first thing people can actually buy!</span>
-        <p>The astro engine became a real product at <a href="https://vedpatrika.in" target="_blank" rel="noopener">vedpatrika.in</a>: a bilingual Janma Patrika anyone can order. I built and run all of it: the Next.js site, the Python API, <strong>Cashfree</strong> payments, delivery over the <strong>WhatsApp Cloud API</strong> with approved templates, email, free calculators and SEO.</p>
-        <figure class="polaroid">
-          <img src="assets/vedpatrika-home.jpg" alt="VedPatrika homepage: 'Your birth chart — not just a chart, a clear reading of your life', with a green Janma Patrika book" width="1280" height="800" loading="lazy" />
-          <figcaption>vedpatrika.in: Hindi first, English on a tap</figcaption>
-        </figure>
-        <div class="lesson"><b>What it taught me</b>Shipping is the easy half. Payments, deliverability, support and Google are where products live or die.</div>
-      </section>
-
-      <section class="stop" style="--c:#22d3ee">
-        <span class="dot" aria-hidden="true">🤖</span>
-        <p class="when">2026 · Aug – Sep</p>
-        <h3>A fleet that works while I sleep</h3>
-        <span class="note" aria-hidden="true">they work while I sleep 😴</span>
-        <p>I run a small team of AI agents on my own Linux server, controlled from Telegram: an assistant that ships code and runs ops, a content pipeline, scheduled research and reports, with shared long-term memory in Postgres.</p>
-        <ul class="builds">
-          <li><a href="https://github.com/adityarya24/agent-notch" target="_blank" rel="noopener">Agent Notch</a> <img src="https://img.shields.io/github/stars/adityarya24/agent-notch?style=flat&amp;label=stars&amp;color=047857" alt="GitHub stars" style="display:inline;vertical-align:middle;height:18px;margin-left:6px" loading="lazy" /><br />A Windows desktop HUD for live AI coding-agent quotas. <a href="agent-notch/">See the page →</a></li>
-          <li><a href="https://github.com/adityarya24/gws-marketing" target="_blank" rel="noopener">GWS Marketing MCP</a><br />Search Console, GA4 and Workspace for agents, with scoped OAuth. It now sends me a weekly SEO report on its own.</li>
-          <li><a href="https://github.com/adityarya24/file-organizer" target="_blank" rel="noopener">Smart File Organizer</a><br />Zero-dependency Downloads/Desktop organizer with undo.</li>
-        </ul>
-        <figure class="polaroid tilt-r narrow">
-          <img src="assets/agent-notch-demo.webp" alt="Agent Notch on a Windows desktop: a slim pill of quota rings, glass hover cards with session and weekly usage, a refresh-quotas button and the settings panel" width="560" height="664" loading="lazy" />
-          <figcaption>Agent Notch: every agent's quota at a glance</figcaption>
-        </figure>
-      </section>
-
-      <section class="stop now" id="now" style="--c:#f472b6">
-        <span class="dot" aria-hidden="true">🚀</span>
-        <p class="when">Now</p>
-        <h3>What I'm building</h3>
-        <span class="note" aria-hidden="true">still shipping ↓</span>
-        <p><strong>Agent Notch</strong>: alerts the moment an agent is stuck waiting for approval, and one click to its terminal.<br />
-        <strong>Hivelane</strong>: just launched. One agent in charge, the rest on call.<br />
-        <strong>VedPatrika</strong>: growing it, one honest improvement at a time.</p>
-      </section>
-    </div>
-
-    <h2 class="section" id="proof">Proof of work</h2>
-    <p class="section-note">My GitHub from the last year. Most of my work is in private repos, so it shows up as squares, not names.</p>
-    <div class="gh">
-      <div class="gh-nums">
-        <div><strong data-gh="contributions">2,179</strong><span>contributions in the last year</span></div>
-        <div><strong data-gh="merged_prs">123</strong><span>merged pull requests</span></div>
-        <div><strong data-gh="public_repos">11</strong><span>public repos</span></div>
-      </div>
-      <div class="heat" aria-label="GitHub contributions over the last year"></div>
-      <div class="heat-foot"><span data-gh="range">last 12 months</span><a href="https://github.com/adityarya24" target="_blank" rel="noopener">github.com/adityarya24 →</a></div>
-      <ul class="shipped" aria-label="Recently shipped"></ul>
-    </div>
-
-    <h2 class="section">How I work</h2>
-    <p class="section-note">What the café, the markets and the code have in common.</p>
-    <div class="principles">
-      <div><h4>Customer first</h4><p>Years at a café counter. I find the real problem before I build.</p></div>
-      <div><h4>Plain language</h4><p>I explain technical things simply, in Hindi and English.</p></div>
-      <div><h4>Ship, then verify</h4><p>Small releases, checked in the real product before I call them done.</p></div>
-      <div><h4>Honest numbers</h4><p>No fake reviews, no inflated metrics. Proof over claims.</p></div>
-    </div>
-
-    <footer id="contact">
-      <h2>Let's talk</h2>
-      <p>Building with AI agents, or need automation that actually runs every day? I'd like to hear about it.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:adityaryawork@gmail.com">adityaryawork@gmail.com</a>
-        <a class="btn" href="https://www.linkedin.com/in/adityaryawork" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://x.com/adityarya_ai" target="_blank" rel="noopener">X</a>
-        <a class="btn" href="https://cal.com/adityarya24/project-discussion" target="_blank" rel="noopener">Book a call</a>
-      </div>
-      <p class="small">© 2026 Aditya Arya · Noida, India</p>
-    </footer>
-  </div>
-  <script>
-    // Reveal stops as they scroll in, fill the rail to match, and follow the mouse with a soft light.
-    (() => {
-      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const items = document.querySelectorAll(".stop, .principles > div, .journey figure, .gh");
-      if (!reduce && "IntersectionObserver" in window) {
-        items.forEach((el) => el.classList.add("reveal"));
-        const io = new IntersectionObserver((entries) => entries.forEach((e) => {
-          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-        }), { rootMargin: "0px 0px -10% 0px" });
-        items.forEach((el) => io.observe(el));
-      }
-      const journey = document.querySelector(".journey");
-      const fill = document.querySelector(".rail-fill");
-      const full = () => journey.offsetHeight - 16;
-      const onScroll = () => {
-        const r = journey.getBoundingClientRect();
-        const done = Math.min(Math.max(innerHeight * 0.6 - r.top, 0), full());
-        fill.style.height = done + "px";
-        fill.style.setProperty("--rail-h", full() + "px");
-      };
-      addEventListener("scroll", onScroll, { passive: true });
-      addEventListener("resize", onScroll);
-      onScroll();
-      // Type the Hivelane session line by line, then start over.
-      const code = document.querySelector(".term-body code");
-      if (code) {
-        const lines = JSON.parse(code.dataset.lines);
-        const cls = (t) => t.startsWith("✓") ? "ok" : t.startsWith("!") ? "warn" : t.startsWith("→") ? "dim" : "";
-        const render = (upto, partial) => {
-          code.innerHTML = "";
-          lines.slice(0, upto).concat(partial ? [partial] : []).forEach(([prompt, text], i, arr) => {
-            const row = document.createElement("div");
-            if (prompt) { const p = document.createElement("span"); p.className = "p"; p.textContent = prompt; row.append(p); }
-            const t = document.createElement("span"); t.className = prompt ? "" : cls(text); t.textContent = text; row.append(t);
-            code.append(row);
-          });
-        };
-        if (reduce) { render(lines.length); }
-        else {
-          const run = async () => {
-            const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-            for (;;) {
-              for (let i = 0; i < lines.length; i++) {
-                const [prompt, text] = lines[i];
-                if (prompt) { for (let k = 1; k <= text.length; k++) { render(i, [prompt, text.slice(0, k)]); await wait(28); } await wait(350); }
-                else { render(i + 1); await wait(520); }
-              }
-              await wait(3500);
-            }
-          };
-          new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { o.disconnect(); run(); } }).observe(code);
-        }
-      }
-      // Proof of work: fill the numbers, heatmap and recent commits from assets/github.json.
-      fetch("assets/github.json").then((r) => r.json()).then((gh) => {
-        document.querySelectorAll("[data-gh]").forEach((el) => {
-          if (typeof gh[el.dataset.gh] === "number") el.textContent = gh[el.dataset.gh].toLocaleString("en-IN");
-        });
-        const fmt = (d, o) => new Date(d).toLocaleDateString("en-GB", o);
-        // Phones get the last six months so the squares stay readable.
-        const skip = innerWidth < 600 ? Math.max(gh.weeks.length - 26, 0) : 0;
-        const since = new Date(gh.first_day); since.setDate(since.getDate() + skip * 7);
-        document.querySelector('[data-gh="range"]').textContent = `since ${fmt(since, { month: "short", year: "numeric" })}`;
-        const heat = document.querySelector(".heat");
-        gh.weeks.slice(skip).forEach((week) => week.forEach((l) => { const c = document.createElement("i"); c.dataset.l = l; heat.append(c); }));
-        const list = document.querySelector(".shipped");
-        gh.recent.forEach((c) => {
-          const li = document.createElement("li");
-          const repo = document.createElement("span"); repo.className = "repo"; repo.textContent = c.repo;
-          const a = document.createElement("a"); a.href = c.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = c.message;
-          const t = document.createElement("time"); t.dateTime = c.date; t.textContent = fmt(c.date, { day: "numeric", month: "short" });
-          li.append(repo, a, t); list.append(li);
-        });
-      }).catch(() => document.querySelector(".heat").remove());
-    })();
-  </script>
-</body>
-</html>
+<link rel="stylesheet" href="assets/editorial/fonts.css">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#0b1223;color:#faf5e9;font:16px/1.65 Inter,sans-serif;--pink:#ff836f;--line:#ffffff25}
+main,nav,footer{width:min(1140px,89%);margin:auto}
+a{color:inherit;text-decoration:none;transition:.2s}a:hover{color:var(--pink)}
+header{position:sticky;top:0;background:#0b1223f5;z-index:5}
+nav,footer,.row,.actions{display:flex;align-items:center;gap:30px}
+nav,footer{height:84px;border-bottom:1px solid var(--line);font-size:14px}
+.brand{margin-right:auto;font:28px Newsreader,Georgia,serif;padding-top:6px}
+.brand b,em,.label,.arrow{color:var(--pink)}
+.pill{border:1px solid #ffffff55;padding:9px 19px;border-radius:32px}
+.hero{display:grid;grid-template-columns:60% 40%;align-items:center;padding:clamp(60px,5.5vw,82px) 0}
+.label,.status,small{font:12px/1.6 Consolas,monospace;letter-spacing:1.6px;text-transform:uppercase}
+.status{display:flex;align-items:center;gap:11px;color:#d3d9e6}
+.status:before{content:"";width:7px;height:7px;border-radius:100%;background:#82dfae;box-shadow:0 0 0 5px #82dfae15}
+h1,h2,h3{font:400 clamp(44px,6.25vw,79px)/.99 Newsreader,Georgia,serif;letter-spacing:-.048em;margin:32px 0 16px}
+p{color:#b8c3d6;max-width:525px;margin:0 0 24px}
+.hero p{font-size:18px}.actions{margin-top:32px;font-size:14px;font-weight:600}
+.primary{background:var(--pink);color:#111625;border-radius:40px;padding:14px 23px}.primary:hover{background:#ffc1af;color:#111625;transform:translateY(-2px)}
+.portrait{position:relative;display:grid;place-items:center;background:radial-gradient(#ffffff24 1px,transparent 1px) center/17px 17px}
+figure{width:73%;margin:0;background:#fcf5e7;color:#162139;padding:13px 13px 9px;transform:rotate(5deg);box-shadow:0 18px 36px #0005;position:relative}
+figure img{display:block;width:100%;aspect-ratio: .9;object-fit:cover}
+figure:before{content:"";position:absolute;width:42%;height:34px;left:29%;top:-14px;background:#e7cf90cf;transform:rotate(-9deg)}
+figcaption{text-align:center;font:25px Caveat,cursive;padding:8px 0 1px}
+svg{position:absolute;left:-3%;bottom:0;width:24%;overflow:visible}
+section,footer{border-top:1px solid var(--line);padding:62px 0}
+h2{font-size:clamp(46px,5vw,70px);margin:15px 0 0}
+.row{justify-content:space-between;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:46px 26px}
+.art{height:clamp(270px,28vw,370px);display:grid;place-items:center;overflow:hidden;background:#26385a;border-radius:14px}
+.art img{width:85%;border-radius:7px;box-shadow:0 16px 40px #0004;transition:.4s}
+.grid a:hover img{transform:scale(1.04)}
+.notch{background:radial-gradient(ellipse at bottom,#9188d9,#373567)}.notch img{width:55%;margin-top:28px}
+.ved{background:#e5cda6}
+h3{font-size:36px;margin:26px 0 10px;letter-spacing:-.025em}.arrow{float:right;font:24px Inter}
+small{color:#adbad0;letter-spacing:1px}
+.grid p{margin:0 0 14px}
+.text{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:40% 60%}.split p{max-width:none}
+.split h3{font-size:29px;margin-top:8px}
+#contact{text-align:center;padding:90px 0}#contact h2{margin:24px 0 36px}footer{height:auto;padding:26px 0;border-bottom:0}
+@media(max-width:800px){
+nav,footer{gap:16px;font-size:13px;height:68px}.brand{font-size:23px}.pill{padding:6px 12px}
+.hero,.grid,.split{grid-template-columns:1fr}.hero{padding:44px 0;gap:54px}
+h1{font-size:clamp(30px,10.2vw,72px);margin:26px 0 14px}.hero p{font-size:16px}.status,.label,small{font-size:11px;letter-spacing:1px}
+.actions{gap:22px;margin-top:23px}.primary{padding:13px 17px}
+figure{width:min(67%,290px);padding:10px}figcaption{font-size:21px}.portrait{max-width:440px;width:100%;margin:auto}svg{left:1%}
+section{padding:42px 0}.row{align-items:end;gap:8px}.row a{font-size:13px;white-space:nowrap;margin-bottom:10px}
+h2{font-size:41px}.split{gap:26px}.grid{gap:32px}.art{height:62vw;max-height:360px}.notch img{max-width:290px}
+footer{flex-wrap:wrap;height:auto}footer .brand{width:100%}}
+@media(max-width:460px){nav .story{display:none}.actions{font-size:13px}.row{display:block}.row a{display:inline-block;margin-top:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="assets/editorial/motion.css"><link rel="stylesheet" href="assets/editorial/electric.css"><link rel="stylesheet" href="assets/editorial/demos.css"><link rel="stylesheet" href="assets/editorial/story.css"></head><body>
+<header><nav><a class="brand" href="#">aditya arya<b>✳</b></a><a href="#work">Work</a><a class="story" href="#story">Journey</a><a class="oss" href="#source">Open source</a><a class="pill" href="#contact">Let’s talk ↗</a></nav><div id="progress"></div></header>
+<main>
+<div class="cover">
+<div class="hero">
+<div><div class="status">Available for work · Noida, IN</div>
+<h1>From a café<br>counter to<br><em>AI agents.</em></h1>
+<p>I’m Aditya. I used to run a café in Gwalior. Now I build tools that help people put AI agents to work.</p>
+<div class="actions"><a class="primary" href="#work">Explore the work ↓</a><a href="https://github.com/adityarya24">GitHub ↗</a></div></div>
+<div class="scene">
+<svg viewBox="0 0 500 500" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="250" cy="250" rx="250" ry="188" transform="rotate(-38 250 250)"/><ellipse cx="250" cy="250" rx="245" ry="183" transform="rotate(-42 250 250)" stroke-dasharray="4 9"/></g></svg>
+<button id="flip" aria-label="Flip portrait to read café receipt" aria-pressed="false">
+<span class="front"><img src="assets/aditya.jpg" alt="Aditya at a café"><span>still taking orders. now in code.</span></span>
+<span class="back"><strong>KITTY CAFÉ</strong><br>GWALIOR / 2018–22<hr>Years at the counter … 04<br>Team members …………… 08<br>Customers/day …… 100+<hr>Lesson #01<br>Listen before you build.<br><br>▌▎▌▌▍▎▌▍▌▌▎▍▌<br>Tap to flip back</span></button>
+<span class="seal">✳</span><span class="note">↖ flip me</span></div>
+</div></div>
+<div class="ticker"><div></div></div>
+<section id="work">
+<div class="stage">
+<div class="row"><div class="label">01 / Selected work</div><div id="tabs"></div></div>
+<div class="deck">
+<article><div><small>01 / Windows desktop</small><h2>Agent <em>Notch</em></h2><p>Track agent quotas and respond to approval requests from the taskbar, side or top of the screen. Pick a mode to see the native UI with sample data.</p><a href="https://adityarya.dev/agent-notch/">See the app ↗</a></div><div class="visual notchDemo">
+<video muted playsinline loop preload="metadata" poster="assets/editorial/notch-poster.jpg" aria-label="Agent Notch Pro beta 13, native demo views with sample data" src="assets/editorial/notch-modes.mp4"></video>
+<div class="modes" role="group" aria-label="Jump to display mode"><button>Taskbar</button><button>Side</button><button>Top</button><button id="toggleVideo" aria-label="Play video">▶</button></div>
+</div>
+</article>
+<article><div><small>02 / Live product</small><h2>VedPatrika</h2><p>VedPatrika uses NASA JPL DE440s data to calculate planetary positions. I built the checkout, bilingual PDF reports and WhatsApp delivery.</p><a href="https://vedpatrika.in">Visit the product ↗</a></div><div class="visual gold"><img src="assets/editorial/ved-current.jpg" alt="VedPatrika homepage"></div></article>
+<article><div><small>03 / Multi-agent orchestration</small><h2>Hivelane</h2><p>One lead agent coordinates a team. I use the CLI to check which agents can take a task. This replay shows the six routable entries on my machine at capture time.</p><a href="https://yuvaanlabs.com/hivelane/">Explore Hivelane ↗</a></div><div class="visual shell">
+<div class="console"><div class="bar"><span>❯_ &nbsp; PowerShell</span><button id="replay">↻ Replay</button></div>
+<pre id="screen" aria-label="Recorded Hivelane CLI output"></pre></div>
+<span class="caption">CLI replay · filtered local roster</span></div>
+</article>
+<article><div><small>04 / Python · AI evaluation</small><h2>Grounded <em>or Not?</em></h2><p>When AI invents a return window, a customer pays the price. My checker compares claims against policy. Try this simplified example.</p><a href="https://github.com/adityarya24/grounded-or-not">Read the code ↗</a></div><div class="visual lab"><small>Policy / Returns within 30 days</small><label for="days">AI says <output id="value">60</output> days.</label><input id="days" type="range" min="5" max="90" step="5" value="60"><strong id="answer" aria-live="polite">× Contradicted</strong><span>Drag to change the answer</span></div></article>
+</div><div class="rail"><div></div></div><small class="hint">Scroll or choose a number ↑</small>
+</div></section>
+<section id="story">
+<div class="label">02 / My journey</div>
+<h2>Three stops. <em>One habit.</em></h2>
+<p class="intro">Find the part that keeps going wrong. Make it easier next time.</p>
+<div class="tickets">
+<div class="ticket">
+<div>2018 – 2022 <span>№ 01</span></div>
+<svg viewBox="0 0 160 100" aria-hidden="true"><path d="M38 39h77c-1 28-9 40-39 40S40 65 38 39Zm76 5c32-12 22 21-5 20M20 83q64 9 121 0M58 30c-17-12 12-15 1-25m20 25C64 18 91 15 80 4m19 26c-15-10 9-15 2-22"/><path d="M46 46q1 13 8 18"/></svg>
+<h3>Kitty Café</h3><p>Eight of us served 100+ customers a day in Gwalior. When an order went wrong, I could pull up a chair and ask what happened.</p>
+<b>Listen first.</b></div>
+<div class="ticket">
+<div>2022 onward <span>№ 02</span></div>
+<svg viewBox="0 0 160 100" aria-hidden="true"><path d="M31 14h99v73H31zM40 14v73M51 64l16-18 13 8 15-22 18 8 10-17M53 74h36M22 26h15m-15 16h15m-15 16h15m-15 16h15M99 74l18-20m-13 21h14"/></svg>
+<h3>Markets & support</h3><p>I kept a trading journal. In freelance support, I used the same habit to document failed webhooks and the fixes clients could repeat.</p>
+<b>Write down what worked.</b></div>
+<div class="ticket">
+<div>2025 onward <span>№ 03</span></div>
+<svg viewBox="0 0 160 100" aria-hidden="true"><rect x="18" y="15" width="122" height="72" rx="8"/><path d="M18 32h122M30 23h1m8 0h1m8 0h1M36 46l16 13-16 13m26-1h20m27-28v31m-16-15h32M98 48l22 22m0-22L98 70"/></svg>
+<h3>Building with AI</h3><p>I wanted one weekly SEO report without jumping between dashboards. I built a tool that pulls Search Console and Analytics data together.</p>
+<b>Automate the repeat work.</b></div>
+</div></section>
+<section id="source"><div class="label">03 / Open source contributions</div>
+<h2>Tools I’ve <em>shared.</em></h2>
+<div class="filters" role="group" aria-label="Filter my repositories">
+<button aria-pressed="true">All</button><button aria-pressed="false">AI &amp; MCP</button><button aria-pressed="false">Apps &amp; tools</button>
+</div>
+<div class="repos">
+<a data-group="2" href="https://github.com/adityarya24/agent-notch"><b>agent-notch</b><span>Keep AI coding quotas visible at the edge of your desktop.</span><small>MIT</small></a>
+<a data-group="1" href="https://github.com/adityarya24/astro-skill"><b>astro-skill</b><span>Calculate Vedic charts and generate reports in Hindi or English.</span><small>AGPL-3.0</small></a>
+<a data-group="1" href="https://github.com/adityarya24/gws-marketing"><b>gws-marketing</b><span>Give agents scoped access to Search Console, GA4 and Workspace.</span><small>MIT</small></a>
+<a data-group="2" href="https://github.com/adityarya24/car-home"><b>car-home</b><span>Put maps, voice controls and large shortcuts on an Android car display.</span><small>MIT</small></a>
+<a data-group="1" href="https://github.com/adityarya24/trading-mcp-server"><b>trading-mcp-server</b><span>Prepare Indian market briefs and keep a trade journal.</span><small>MIT</small></a>
+<a data-group="2" href="https://github.com/adityarya24/file-organizer"><b>file-organizer</b><span>Sort Downloads and Desktop files with the option to undo moves.</span><small>MIT</small></a>
+</div>
+<a class="more" href="https://github.com/adityarya24?tab=repositories">All repositories on GitHub ↗</a></section>
+<section id="contact"><div class="label">04 / Open for projects</div><h2>What’s <em>brewing?</em></h2><a class="primary" href="mailto:adityaryawork@gmail.com">adityaryawork@gmail.com ↗</a></section>
+</main><footer><a class="brand" href="#">aditya arya✳</a><a href="https://cal.com/adityarya24/project-discussion">Book a call ↗</a><a href="https://www.linkedin.com/in/adityaryawork">LinkedIn ↗</a><a href="#">Back to top ↑</a></footer>
+<script src="assets/editorial/motion.js"></script><script src="assets/editorial/roster.js"></script><script src="assets/editorial/demos.js"></script></body></html>

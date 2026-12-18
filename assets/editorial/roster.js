@@ -1,0 +1,1 @@
+const recording = {"version":"Hivelane 1.1.5","rows":["agy binary=yes mcp=no routable=yes","claude binary=yes mcp=no routable=yes","codex binary=yes mcp=no routable=yes","codex-orchestrator binary=yes mcp=no routable=yes","cursor binary=yes mcp=no routable=yes","grok binary=yes mcp=no routable=yes"]};

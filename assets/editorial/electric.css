@@ -1,0 +1,14 @@
+body{--copy:#43495a;--on:white;--stage:#101527;--highlight:#ff9275;--stamp:#ff633b;--deep:#171d30}
+
+
+
+p{color:var(--copy)}.seal{color:var(--stamp)}
+.primary,.ticker,#workers .done{color:var(--on)}
+.primary:hover{background:var(--ink);color:var(--paper)}
+#work{background:var(--stage)}article p{color:#e4e5ec}
+.stage .label,.stage a,.stage em{color:var(--highlight)}
+#tabs [aria-pressed=true],.rail div{background:var(--highlight);color:var(--stage)}
+.visual{color:var(--deep)}.visual button{background:var(--deep)}
+.purple{background:var(--wash,linear-gradient(145deg,#9686ff,#362a91))}
+.gold{background:var(--gold,#e9bf7d)}.mint{background:var(--mint,#abefd2)}.lab{background:var(--lab,#fff3d7)}
+.lab input{accent-color:var(--deep)}

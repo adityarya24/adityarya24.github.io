@@ -1,0 +1,25 @@
+.visual.notchDemo,.visual.shell{min-width:0;container-type:inline-size;gap:0}
+.notchDemo{background:#25264c}
+.notchDemo video{width:100%;min-height:0;flex:1;object-fit:contain}
+.modes{display:flex;justify-content:center;gap:1.5cqw;width:100%;padding:10px 0;background:#1e2140}
+.modes button,.bar button{font:600 clamp(12px,3cqw,15px) Inter;color:white;background:transparent;border:1px solid #ffffff45;padding:9px 3cqw}
+.modes button[aria-pressed=true],.modes button:hover,.bar button:hover{background:#edeaff;color:#161831}
+.shell{background:linear-gradient(135deg,#94ead1,#4abf99);padding:5% 3% 3%}
+.console{background:#101922;color:#eff3ff;border-radius:13px;width:100%;overflow:auto;box-shadow:0 15px 30px #163f3c44;scrollbar-width:thin}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:9px 4%;background:#202f3a;font:14px Consolas,monospace}
+.bar button{padding:6px 10px}
+#screen{margin:0;padding:4%;min-height:37cqw;font:clamp(11px,2.75cqw,16px)/1.48 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+#screen b{color:#77f3cd;font-weight:400}
+#screen i{color:#ffc991;font-style:normal}
+#screen:after{content:'▍';color:#77f3cd}
+.caption{font:clamp(11px,2.65cqw,15px) Consolas,monospace;margin-top:4%;color:#103c33}
+@media(max-height:740px){.shell{padding:2%}.caption{margin-top:1%}.bar{position:sticky;top:0}}
+.cover{overflow:clip}
+@media(max-width:360px){
+nav{gap:10px;white-space:nowrap}nav .brand{font-size:20px}nav .pill{padding:6px 9px}
+#screen{line-height:1.25;padding:2%}
+}
+@media(max-height:740px) and (max-width:800px){
+article:has(.shell) p,article:has(.notchDemo) p{font-size:13px;line-height:1.25}
+article:has(.shell),article:has(.notchDemo){gap:8px}
+}
