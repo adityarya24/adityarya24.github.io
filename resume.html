@@ -2,35 +2,112 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aditya Arya | AI Engineer | Résumé</title>
+<meta name="description" content="Aditya Arya, AI engineer: agents, MCP servers and LLM systems in production, measured with evals. Noida, India or remote.">
 <link rel="stylesheet" href="assets/editorial/fonts.css">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f7f2e6;color:#171d30;font:16px/1.6 Inter,Arial,sans-serif}
-nav,main{margin:auto;width:min(780px,90%)}
-nav{position:sticky;top:0;background:#f7f2e6;display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #171d3033;font-size:14px;font-weight:600}
-a{color:#2845da;text-underline-offset:4px}nav a{text-decoration:none}
-.pdf{border-radius:40px;color:white;background:#304cec;padding:12px 20px}.pdf:hover{background:#171d30}
-main{padding:52px 0 76px}h1{font:clamp(52px,9vw,84px)/1 Newsreader,Georgia,serif;letter-spacing:-.05em;margin:0}
-h1 span{color:#304cec}h2,.role{font:600 13px/1.6 Inter,Arial,sans-serif;letter-spacing:.09em;color:#2845da}
-h2{border-top:1px solid #171d3033;padding-top:21px;margin:36px 0 12px}
-h3{font-size:18px;margin:20px 0 0}small{color:#535974;font-size:14px}
-p{margin:6px 0 20px;color:#32394e}.links{display:flex;flex-wrap:wrap;gap:7px 18px;font-size:14px;margin-top:18px}
-@media(max-width:400px){nav{font-size:13px}.pdf{padding:11px 14px}}
-@media print{nav{display:none}body{background:white}article{break-inside:avoid}}
+*{box-sizing:border-box}
+:root{--ink:#171d30;--soft:#4a5068;--mute:#6b7089;--blue:#304cec;--blue-d:#2845da;--cream:#f7f2e6;--line:#171d3024}
+body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 Inter,Arial,sans-serif}
+a{color:var(--blue-d);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+nav{position:sticky;top:0;z-index:2;background:var(--cream);border-bottom:1px solid var(--line)}
+nav div{margin:auto;width:min(860px,92%);display:flex;align-items:center;justify-content:space-between;padding:14px 0;font-size:14px;font-weight:600}
+.pdf{border-radius:40px;color:#fff;background:var(--blue);padding:10px 18px}.pdf:hover{background:var(--ink);text-decoration:none}
+.sheet{margin:36px auto 72px;width:min(860px,92%);background:#fffdf8;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -40px #171d3066}
+header{padding:38px 44px 26px;background:var(--cream);border-bottom:1px solid var(--line);position:relative}
+h1{font:400 64px/0.95 Newsreader,Georgia,serif;letter-spacing:-.045em;margin:0}
+h1 span{color:var(--blue)}
+.role{margin-top:12px;font:400 21px/1.3 Newsreader,Georgia,serif;font-style:italic;color:var(--ink)}
+.seek{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13px;font-weight:600;color:var(--ink)}
+.seek:before{content:"";width:7px;height:7px;border-radius:50%;background:#1fae5b}
+.links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px;font-size:13px;color:var(--soft)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stats div{padding:14px 18px 13px;border-right:1px solid var(--line)}.stats div:last-child{border-right:0}
+.stats b{display:block;font:400 26px/1 Newsreader,Georgia,serif;color:var(--blue);letter-spacing:-.02em}
+.stats span{display:block;margin-top:5px;font-size:11.5px;line-height:1.3;color:var(--soft)}
+.body{padding:8px 44px 30px}
+section{display:grid;grid-template-columns:128px 1fr;gap:0 24px;padding:16px 0 4px;border-top:1px solid var(--line)}
+section:first-child{border-top:0}
+h2{margin:2px 0 0;font:600 11px/1.5 Inter,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-d)}
+.item{margin-bottom:11px}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+h3{margin:0;font-size:15px;font-weight:600}
+.meta{flex:none;font-size:12px;color:var(--mute)}
+p,li{margin:0;color:#32394e}
+ul{margin:4px 0 0;padding-left:16px}li{margin-bottom:2px}li::marker{color:var(--blue)}
+.skills{display:grid;grid-template-columns:auto 1fr;gap:3px 16px;margin-bottom:10px}
+.skills dt{font-weight:600;font-size:13.5px}.skills dd{margin:0;color:#32394e}
+@media(max-width:700px){
+ header{padding:28px 22px 20px}h1{font-size:46px}.role{font-size:18px}
+ .stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .body{padding:4px 22px 22px}section{grid-template-columns:1fr;gap:6px}
+ .head{flex-direction:column;gap:0}.skills{grid-template-columns:1fr;gap:0}.skills dd{margin-bottom:6px}
+}
+@page{size:A4;margin:0}
+@media print{
+ body{background:#fff;font-size:8.8pt;line-height:1.32;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ nav{display:none}.sheet{margin:0;width:auto;border:0;border-radius:0;box-shadow:none;background:#fff}
+ header{padding:22px 34px 13px}h1{font-size:34pt}.role{font-size:13pt;margin-top:7px}.seek{margin-top:7px;font-size:9pt}.links{font-size:8.8pt;margin-top:5px}
+ .stats{padding:0 20px}.stats div{padding:7px 14px 6px}.stats b{font-size:17pt}.stats span{font-size:7.8pt;margin-top:3px}
+ .body{padding:2px 34px 0}section{grid-template-columns:92px 1fr;gap:0 16px;padding:7px 0 0}
+ h2{font-size:7.6pt}h3{font-size:9.9pt}.meta{font-size:8.2pt}.item{margin-bottom:5px}ul{margin-top:1px}li{margin-bottom:1px}
+ .skills{gap:1px 12px;margin-bottom:4px}.skills dt{font-size:9pt}
+ .item,section{break-inside:avoid}
+}
 </style></head><body>
-<nav><a href="index.html">← Portfolio</a><a class="pdf" href="assets/Aditya-Arya-Resume.pdf" download="Aditya-Arya-Resume.pdf">Download PDF ↓</a></nav>
-<main><h1>Aditya Arya<span>.</span></h1>
-<div class="role">AI ENGINEER    /    AGENT SYSTEMS &amp; AUTOMATION</div><div class="links">Noida, India<a href="mailto:adityaryawork@gmail.com">adityaryawork@gmail.com</a><a href="https://adityarya.dev/">adityarya.dev</a><a href="https://github.com/adityarya24">github.com/adityarya24</a><a href="https://www.linkedin.com/in/adityaryawork">LinkedIn</a></div>
-<h2>EXPERIENCE</h2>
-<article><h3>Independent AI Engineer</h3><small>2026 - Present</small><p>Build and operate AI tools for coding agents and customer support. Develop Python APIs and MCP servers, integrate payments and messaging, and test model behavior against fixed examples.</p></article>
-<article><h3>Independent Trader</h3><small>2022 - 2026</small><p>Automated market data collection and daily reports for my own trading workflow.</p></article>
-<article><h3>Founder &amp; Operations Manager, Kitty Café</h3><small>2018 - 2022</small><p>Led a team of eight serving 100+ customers daily in Gwalior. Managed customer complaints, suppliers, inventory and the café’s profit and loss.</p></article>
-<h2>SELECTED PROJECTS</h2>
-<article><h3><a href="https://yuvaanlabs.com/hivelane/">Hivelane</a> ↗</h3><small>Agent orchestration</small><p>Built a system that routes tasks across coding assistants, hands work to another agent when usage limits are reached and records each action for review.</p></article>
-<article><h3><a href="https://vedpatrika.in/">VedPatrika</a> ↗</h3><small>Python, Next.js, WhatsApp Cloud API</small><p>Built a bilingual reporting product with Cashfree checkout and PDF delivery. Checked the migration to NASA JPL DE440s against 5,900 charts. Report generation time fell from 12 to 8 seconds.</p></article>
-<article><h3><a href="https://adityarya.dev/agent-notch/">Agent Notch</a> ↗</h3><small>Windows desktop</small><p>Built a desktop app that displays coding agent quotas and session limits, flags approval requests and opens the relevant terminal.</p></article>
-<article><h3><a href="https://github.com/adityarya24/grounded-or-not">Grounded or Not</a> ↗</h3><small>Python, unittest</small><p>Built a policy checker that explains each verdict with evidence. Added a regression test for conflicting return windows after the checker treated a contradiction as partial support.</p></article>
-<h2>AI EVALUATION</h2>
-<p>Tested a WhatsApp support assistant on 32 synthetic questions. It answered 22 supported questions, refused four restricted requests and abstained on six questions without enough evidence. A human reviews each draft before sending.</p>
-<h2>SKILLS</h2>
-<p>Python, TypeScript, JavaScript, SQL, Bash, FastMCP, retrieval-augmented generation, API integrations, pytest, Linux, Docker, GitHub Actions and technical support. Fluent in Hindi and English.</p>
-</main></body></html>
+<nav><div><a href="index.html">← Portfolio</a><a class="pdf" href="assets/Aditya-Arya-Resume.pdf" download="Aditya-Arya-Resume.pdf">Download PDF ↓</a></div></nav>
+<article class="sheet">
+<header>
+ <h1>Aditya Arya<span>.</span></h1>
+ <div class="role">AI Engineer: agents, MCP servers and LLM systems in production, measured with evals</div>
+ <div class="seek">Open to AI engineering roles · Noida, India or remote</div>
+ <div class="links"><a href="mailto:adityaryawork@gmail.com">adityaryawork@gmail.com</a><a href="https://adityarya.dev/">adityarya.dev</a><a href="https://github.com/adityarya24">github.com/adityarya24</a><a href="https://www.linkedin.com/in/adityaryawork">linkedin.com/in/adityaryawork</a></div>
+</header>
+<div class="stats">
+ <div><b>4</b><span>MCP servers built, one approved in OpenAI's Apps review</span></div>
+ <div><b>1,000+</b><span>tests in CI for Hivelane, Linux and Windows</span></div>
+ <div><b>5,900</b><span>charts in the parity harness for an engine swap</span></div>
+ <div><b>22/22</b><span>answers grounded in a RAG eval, 4/4 refusals</span></div>
+</div>
+<div class="body">
+<section><h2>Summary</h2><div class="item"><p>Self-taught AI engineer who builds agent systems and runs them for real: Hivelane, a control plane that moves work between coding agents; four MCP servers (a ChatGPT app, the open-source astro-skill engine, a Search Console/GA4 server and a Windows desktop-control server); and a 24/7 fleet of AI agents on my own Linux server. I measure before I trust, build every day with Claude Code and Codex, and review what they write as carefully as my own code.</p></div></section>
+
+<section><h2>Agents &amp; MCP</h2><div>
+ <div class="item"><div class="head"><h3><a href="https://yuvaanlabs.com/hivelane/">Hivelane</a>, control plane for coding agents</h3><span class="meta">yuvaanlabs.com/hivelane</span></div>
+ <ul><li>Routes tasks across coding-agent CLIs (Claude Code, Codex and others), hands work over when one hits its usage limit, and keeps an action ledger of what each agent did; 1,000+ tests in CI on Linux and Windows.</li></ul></div>
+ <div class="item"><div class="head"><h3>VedPatrika ChatGPT app, public MCP server</h3><span class="meta">OpenAI Apps review: approved</span></div>
+ <ul><li>Remote MCP server (FastMCP, streamable HTTP) with 4 typed tools; every answer is computed by the engine, never generated by the model.</li>
+ <li>Built for review: domain verification, no logging of birth data or caller IPs, worldwide place lookup with IANA timezones.</li></ul></div>
+ <div class="item"><div class="head"><h3>24/7 agent fleet on my own server</h3><span class="meta">Linux VPS · systemd, cron</span></div>
+ <ul><li>Specialised agents that research and draft content, write daily reports and open SEO pull requests that are reviewed before merge; controlled from Telegram, with model routing and fallbacks.</li></ul></div>
+ <div class="item"><div class="head"><h3><a href="https://yuvaanlabs.com/agent-notch/">Agent Notch</a>, usage-limit HUD for coding agents</h3><span class="meta">Windows, plus macOS in Pro</span></div>
+ <ul><li>Live quota, session limits and reset times for Claude Code, Codex, Gemini, Grok and OpenCode; free open-source and paid editions with licensing and a signed update feed.</li></ul></div>
+</div></section>
+
+<section><h2>LLM systems &amp; evals</h2><div>
+ <div class="item"><div class="head"><h3>Grounded WhatsApp support assistant (RAG + evals)</h3><span class="meta">live · Python</span></div>
+ <ul><li>Hybrid retrieval (BM25 plus dense, reciprocal rank fusion) for Hindi, English and Hinglish; abstains before any model call when the knowledge base cannot answer, and a human taps Send before a draft reaches a customer.</li>
+ <li>Eval set of 32 questions: retrieval 22/22, answers 22/22, refusals 4/4, abstentions 6/6. Chose a 34 MB index over a 543 MB model to fit a 500 MB memory cap.</li></ul></div>
+ <div class="item"><div class="head"><h3>Engine migration with a parity harness: Swiss Ephemeris to NASA JPL DE440s</h3><span class="meta">Dec 2026</span></div>
+ <ul><li>Swapped a licensed dependency behind a shim and checked it on 5,900 charts: 0 sign, nakshatra, pada or ascendant mismatches outside constructed boundary cases; reports went from 12 s to 8 s.</li></ul></div>
+ <div class="item"><div class="head"><h3>Matched agent evaluation, Windows desktop-control MCP server</h3><span class="meta">Oct 2026</span></div>
+ <ul><li>Protocol written first (fixed model and effort, identical prompts with recorded hashes, alternating order, fixture reset each run); 12/12 runs passed, 11.4% faster median completion and 23% fewer input tokens.</li></ul></div>
+</div></section>
+
+<section><h2>Experience</h2><div>
+ <div class="item"><div class="head"><h3>Independent AI Engineer</h3><span class="meta">2026 – Present</span></div>
+ <p>Built and run everything above, plus <a href="https://vedpatrika.in">VedPatrika</a>, a live Vedic astrology product: Python API, bilingual Next.js site, 16-page Hindi/English PDF reports, Cashfree payments and WhatsApp Cloud API support.</p></div>
+ <div class="item"><div class="head"><h3>Full-time Trader</h3><span class="meta">2022 – 2026</span></div>
+ <p>Traded on my own account after the café closed; started coding by automating my broker login, market data and daily reports.</p></div>
+ <div class="item"><div class="head"><h3>Founder &amp; Operations Manager, The Kitty Cafe, Gwalior</h3><span class="meta">2018 – 2022</span></div>
+ <p>Ran a café serving 100+ customers daily until COVID closed it; led a team of 8 and owned vendor, inventory and P&amp;L decisions.</p></div>
+</div></section>
+
+<section><h2>Skills</h2><dl class="skills">
+ <dt>Agents &amp; MCP</dt><dd>MCP servers (FastMCP, low-level SDK), tool calling, multi-agent routing and handoff, Claude Code, Codex</dd>
+ <dt>LLM &amp; evals</dt><dd>Anthropic and OpenAI APIs, structured output, RAG (BM25, embeddings, rank fusion), LLM-as-judge, parity harnesses</dd>
+ <dt>Languages</dt><dd>Python (asyncio, Pydantic, pytest), TypeScript/JavaScript (Node, React, Next.js), SQL, Bash</dd>
+ <dt>Infra · Spoken</dt><dd>Linux, systemd, Docker, GitHub Actions, webhooks · Hindi (native), English (fluent)</dd>
+</dl></section>
+</div>
+</article>
+</body></html>
